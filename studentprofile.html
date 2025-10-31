@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vikas KR - Resume & Bio-data</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+      color: #222;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    nav {
+      background-color: #34495e;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 16px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      background-color: white;
+      padding: 25px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+
+    h2 {
+      color: #2c3e50;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+    }
+
+    ul {
+      line-height: 1.7;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #2c3e50;
+      color: white;
+      padding: 10px;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+
+    button {
+      background-color: #2c3e50;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    button:hover {
+      background-color: #1a252f;
+    }
+  </style>
+  <script>
+    function goToPage(page) {
+      if (page === 'resume') {
+        document.getElementById('resumePage').style.display = 'block';
+        document.getElementById('bioPage').style.display = 'none';
+      } else {
+        document.getElementById('resumePage').style.display = 'none';
+        document.getElementById('bioPage').style.display = 'block';
+      }
+    }
+
+    function showMessage() {
+      alert("Thank you for visiting my website!");
+    }
+  </script>
+</head>
+<body onload="goToPage('bio')">
+
+  <header>
+    <h1>VIKAS K R</h1>
+    <p>Simple Student Portfolio Website</p>
+  </header>
+
+  <nav>
+    <a href="#" onclick="goToPage('bio')">Bio-data</a>
+    <a href="#" onclick="goToPage('resume')">Resume</a>
+  </nav>
+
+  <div class="container" id="bioPage">
+    <h2>Bio-data</h2>
+    <p><strong>Name:</strong> VIKAS K R</p>
+    <p><strong>Date of Birth:</strong> 10th October 2004</p>
+    <p><strong>Gender:</strong> Male</p>
+    <p><strong>Address:</strong> Davanagere, Karnataka, India</p>
+    <p><strong>Contact:</strong> +91-9XXXXXXXXX</p>
+    <p><strong>Email:</strong> vikas@example.com</p>
+    <h3>Hobbies</h3>
+    <ul>
+      <li>Reading technical blogs</li>
+      <li>Learning programming</li>
+      <li>Listening to music</li>
+    </ul>
+    <button onclick="showMessage()">Click Me</button>
+  </div>
+
+  <div class="container" id="resumePage" style="display:none;">
+    <h2>Resume</h2>
+    <h3>Career Objective</h3>
+    <p>To learn and grow as a software developer by gaining practical experience in web technologies.</p>
+
+    <h3>Educational Qualification</h3>
+    <ul>
+      <li>Bachelor of Engineering (Computer Science) - BIET, Davanagere (VTU)</li>
+      <li>PUC - Karnataka State Board</li>
+      <li>SSLC - Karnataka Secondary Education Examination Board</li>
+    </ul>
+
+    <h3>Technical Skills</h3>
+    <ul>
+      <li>Languages: C, Java, Python</li>
+      <li>Web: HTML, CSS, JavaScript</li>
+      <li>Database: MySQL</li>
+    </ul>
+
+    <h3>Personal Strengths</h3>
+    <ul>
+      <li>Hardworking and sincere</li>
+      <li>Quick learner</li>
+      <li>Good teamwork and communication</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 VIKAS K R | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
